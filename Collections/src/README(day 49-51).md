@@ -92,10 +92,3 @@ Every folder is one day. Each class is runnable and has short notes in its comme
 - Open the project in IntelliJ IDEA or Eclipse, mark each `src` folder as a source root, and run any class that has a `main` method.
 - `Driver` (day 50) is meant to be run in **debug mode** with a breakpoint on the last line.
 
----
-
-## Up next
-
-More collections and framework internals. This README will be updated as new days are added.
-
-**Follow along:** [LinkedIn profile link]
