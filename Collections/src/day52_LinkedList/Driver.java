@@ -9,7 +9,7 @@ public class Driver {
 
         list.add("Banglore");
         list.add("Chennai");
-        list.add(2,"jdhbvbs");  // this doesnt mean that it goes directly to second index it goes through 0 1 then 2
+        list.add(2,"Vizag");  // this doesnt mean that it goes directly to second index it goes through 0 1 then 2
         list.add("Hyderabad");
         list.add("Mysore");
         list.add("Delhi");
